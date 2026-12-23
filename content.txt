@@ -1,0 +1,5 @@
+Name : Aditya Kelkar
+Basically create this portfolio such that i will be hired as an AI Engineer. I have many interests inlcuding AI Engineering, Servers, Self Hosting, Deployment, System Design etc. 
+this is the only project i have fully developed currently
+https://github.com/Aditya-K69/TARS-terminal-agent/
+it is published as standalone binary and an npm package.
