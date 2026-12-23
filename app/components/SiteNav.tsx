@@ -7,6 +7,7 @@ import { Compass } from "./icons";
 export function SiteNav({ current = "home" }: { current?: "home" | "blogs" }) {
   const { scrollYProgress } = useScroll();
   const isHome = current === "home";
+  const resumeHref = "/AdityaKelkar-1.pdf";
 
   return (
     <header className="site-header">
@@ -31,6 +32,14 @@ export function SiteNav({ current = "home" }: { current?: "home" | "blogs" }) {
               <a className="nav-link" href="#contact">
                 Contact
               </a>
+              <a
+                className="button button-gold nav-resume"
+                href={resumeHref}
+                download="AdityaKelkar-Resume.pdf"
+                aria-label="Download resume"
+              >
+                Resume
+              </a>
             </>
           ) : (
             <>
@@ -46,6 +55,14 @@ export function SiteNav({ current = "home" }: { current?: "home" | "blogs" }) {
               <Link className="nav-link" href="/#contact">
                 Contact
               </Link>
+              <a
+                className="button button-gold nav-resume"
+                href={resumeHref}
+                download="AdityaKelkar-Resume.pdf"
+                aria-label="Download resume"
+              >
+                Resume
+              </a>
             </>
           )}
         </div>
